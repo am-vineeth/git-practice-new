@@ -1,3 +1,5 @@
 My new git repo
-Practicing git commands hands-on
+Practicing git 
+main branch version
 Feature branch version
+
